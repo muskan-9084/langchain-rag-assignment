@@ -1,0 +1,75 @@
+﻿Question 1: What is attention mechanism?
+
+
+ RAG Answer:
+
+- Attention allows a model to focus on relevant parts of the input sequence.
+
+- It helps in handling long-range dependencies in data.
+[Source: Chunk 1] 
+Question 2: Why is attention important in deep learning?
+
+
+RAG Answer:
+
+- It overcomes the limitations of fixed-size context windows.
+
+- Enables parallel processing in transformer models.
+[Source: Chunk 3]
+
+🔍 Retrieved Chunks:
+[Chunk 1]: In deep learning, attention improves the ability to model long sequences...
+[Chunk 3]: It allows transformers to weigh all input positions simultaneously...
+
+🧠 Raw LLM Answer:
+Attention is important in deep learning because it allows models to capture dependencies regardless of distance in the sequence.
+
+ 
+Question 3: What are the main types of attention models?
+
+
+RAG Answer:
+
+- Additive attention
+- Dot-product attention
+- Multi-head attention
+[Source: Chunk 2]
+
+🔍 Retrieved Chunks:
+[Chunk 2]: There are several forms of attention including additive and dot-product...
+[Chunk 4]: Multi-head attention improves representation learning...
+
+🧠 Raw LLM Answer:
+The main types of attention models include additive attention, dot-product attention, and multi-head attention.
+Question 4: Explain the concept of self-attention.
+
+ 
+RAG Answer:
+
+- Each word attends to every other word in the sequence.
+
+- Helps build contextual representation for each token.
+[Source: Chunk 5]
+
+🔍 Retrieved Chunks:
+[Chunk 5]: Self-attention enables each token to attend to all others in a sentence...
+[Chunk 3]: This mechanism is key to transformer models...
+
+🧠 Raw LLM Answer:
+Self-attention allows each word in a sentence to consider the entire sentence when forming its representation.
+
+
+Question 5: How does attention differ from traditional RNNs or CNNs?
+
+
+RAG Answer:
+- RNNs process sequentially, attention allows parallelism.
+- CNNs focus on local context, attention is global.
+[Source: Chunk 6]
+
+🔍 Retrieved Chunks:
+[Chunk 6]: Attention differs from RNNs by enabling simultaneous access to all tokens...
+[Chunk 2]: While CNNs use filters on local windows, attention can relate distant words...
+
+🧠 Raw LLM Answer:
+Unlike RNNs and CNNs, attention mechanisms can consider the entire input at once, enabling parallelism and better global context handling.
